@@ -15,6 +15,7 @@ Research Interests: My research interests include *machine learning* and *data m
 
 #### Publications and Citations: [at DBLP (2016 - date)](https://dblp.org/pid/80/2266-19.html) and [by Google Scholar](https://scholar.google.com.hk/citations?user=yBaTk-gAAAAJ&hl=en)
 
+<font color="gray"><u>Machine Learning & Data Mining:</u></font>
 * Du, G., et al. "Missing multi-label learning with TSK fuzzy system and adaptive graph." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3196-3210. [[code](https://github.com/wangao-ysu/M2FSAG)]
 * Ye, Q., et al. "Dual fuzzy modeling for semi-supervised multi-label feature selection." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3404-3418. [[code](https://github.com/JNU-IHCILab/DuetFS)]
 * Zhang, Z., et al. "ORAL: Adaptive gap increasing for advantage learning via Occam's Razor principle." IEEE Trans. Neural Netw. Learn. Syst., 2026, 37 (4): 1904-1918.
@@ -31,8 +32,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Zhang, J., et al. "Multi-label feature selection via global relevance and redundancy optimization." In IJCAI, Yokohama, Japan, 2020, pp. 2512–2518. [[code](GRRO-master.zip)] [[report](v15.pptx)] [[poster](poster.pdf)]
 * Zhang, J., et al. "Manifold regularized discriminative feature selection for multi-label learning." Pattern Recognit., 2019, 95: 136-150. [[code](MDFS-master.zip)]
 
----
-
+<font color="gray"><u>Brain Cognition & BCI:</u></font>
 * Li, Y., et al. "Multi-label semantic decoding via hierarchical encoding and sparse representation fusion." Pattern Recognit., 2027, 182: 114789. [[code](https://github.com/cseroun06/HERF)] [[data1](https://naturalscenesdataset.org/)] [[data2](https://crcns.org/data-sets/vc/vim-2)] [[data3](https://bold5000-dataset.github.io/website/download.html)]
 * Ye, Q., et al. "Multimodal multilabel semantic decoding from fMRI by hierarchical feature encoding." IEEE J. Biomed. Health Inform., 2027, in press.
 * Xu, G., et al. "Probability distribution alignment and low-rank weight decomposition for source-free domain adaptive brain decoding." In AAAI, Singapore, 2026, pp. 27233-27241.
@@ -44,8 +44,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Liu, D., et al. "Multi-source transfer learning for EEG classification based on domain adversarial neural network." IEEE Trans. Neural Syst. Rehabil. Eng., 2023, 31: 218-228.
 * Liu, S., et al. "Subject adaptation convolutional neural network for EEG-based motor imagery classification." J. Neural Eng., 2022, 19 (6): 066003.
 
----
-
+<font color="gray"><u>Interdisciplinary Applications:</u></font>
 * Yuan, C., et al. "Bridging entity discontinuity: Zero-shot relation triplet extraction with boundary-guided graph path refinement."  In AAAI, Montréal, Canada, 2027.
 * Wu, H., et al. "Cold-start user recommendation via heterogeneous domain adaptation." ACM Trans. Inform. Syst., 2025, 43 (5): 1-26. [[code](https://github.com/wuhanrui/FDMA)]
 * Guo, Z., et al. "Online transfer learning with pseudo label for gait phase prediction." IEEE Trans. Instrum. Meas., 2024, 73: 1-15.
