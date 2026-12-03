@@ -29,7 +29,9 @@ Research Interests: My research interests include *machine learning* and *data m
 * Tan, A., et al. "Semi-supervised partial multi-label classification via consistency learning." Pattern Recognit., 2022, 131: 108839.
 * Huang, Z.-A., et al. "Identification of autistic risk candidate genes and toxic chemicals via multi-label learning." IEEE Trans. Neural Netw. Learn. Syst., 2021, 32 (9): 3971-3984.
 * Zhang, J., et al. "Multi-label feature selection via global relevance and redundancy optimization." In IJCAI, Yokohama, Japan, 2020, pp. 2512–2518. [[code](GRRO-master.zip)] [[report](v15.pptx)] [[poster](poster.pdf)]
-* Zhang, J., et al. "Manifold regularized discriminative feature selection for multi-label learning." Pattern Recognit., 2019, 95: 136-150. [[code](MDFS-master.zip)] 
+* Zhang, J., et al. "Manifold regularized discriminative feature selection for multi-label learning." Pattern Recognit., 2019, 95: 136-150. [[code](MDFS-master.zip)]
+
+---
 
 * Li, Y., et al. "Multi-label semantic decoding via hierarchical encoding and sparse representation fusion." Pattern Recognit., 2027, 182: 114789. [[code](https://github.com/cseroun06/HERF)] [[data1](https://naturalscenesdataset.org/)] [[data2](https://crcns.org/data-sets/vc/vim-2)] [[data3](https://bold5000-dataset.github.io/website/download.html)]
 * Ye, Q., et al. "Multimodal multilabel semantic decoding from fMRI by hierarchical feature encoding." IEEE J. Biomed. Health Inform., 2027, in press.
@@ -41,6 +43,8 @@ Research Interests: My research interests include *machine learning* and *data m
 * Wu, H., et al. "Online privacy-preserving EEG classification by source-free transfer learning." IEEE Trans. Neural Syst. Rehabil. Eng., 2024, 32: 3059-3070.
 * Liu, D., et al. "Multi-source transfer learning for EEG classification based on domain adversarial neural network." IEEE Trans. Neural Syst. Rehabil. Eng., 2023, 31: 218-228.
 * Liu, S., et al. "Subject adaptation convolutional neural network for EEG-based motor imagery classification." J. Neural Eng., 2022, 19 (6): 066003.
+
+---
 
 * Yuan, C., et al. "Bridging entity discontinuity: Zero-shot relation triplet extraction with boundary-guided graph path refinement."  In AAAI, Montréal, Canada, 2027.
 * Wu, H., et al. "Cold-start user recommendation via heterogeneous domain adaptation." ACM Trans. Inform. Syst., 2025, 43 (5): 1-26. [[code](https://github.com/wuhanrui/FDMA)]
