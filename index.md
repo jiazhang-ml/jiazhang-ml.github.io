@@ -15,7 +15,7 @@ Research Interests: My research interests include *machine learning* and *data m
 
 #### Publications and Citations: [at DBLP (2016 - date)](https://dblp.org/pid/80/2266-19.html) and [by Google Scholar](https://scholar.google.com.hk/citations?user=yBaTk-gAAAAJ&hl=en)
 
-<font color="gray"><u>ML & DM:</u></font>
+<font color="gray"><u>Machine Learning & Data Mining:</u></font>
 * Du, G., et al. "Missing multi-label learning with TSK fuzzy system and adaptive graph." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3196-3210. [[code](https://github.com/wangao-ysu/M2FSAG)]
 * Ye, Q., et al. "Dual fuzzy modeling for semi-supervised multi-label feature selection." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3404-3418. [[code](https://github.com/JNU-IHCILab/DuetFS)]
 * Zhang, Z., et al. "ORAL: Adaptive gap increasing for advantage learning via Occam's Razor principle." IEEE Trans. Neural Netw. Learn. Syst., 2026, 37 (4): 1904-1918.
