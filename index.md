@@ -35,7 +35,6 @@ Research Interests: My research interests include *machine learning* and *data m
 <font color="gray"><u>Brain-Inspired Intelligence & BCI:</u></font>
 * Li, Y., et al. "Multi-label semantic decoding via hierarchical encoding and sparse representation fusion." Pattern Recognit., 2027, 182: 114789. [[code](https://github.com/cseroun06/HERF)] [[data1](https://naturalscenesdataset.org/)] [[data2](https://crcns.org/data-sets/vc/vim-2)] [[data3](https://bold5000-dataset.github.io/website/download.html)]
 * Ye, Q., et al. "Multimodal multilabel semantic decoding from fMRI by hierarchical feature encoding." IEEE J. Biomed. Health Inform., 2027, in press.
-* Yan, J., et al. "Exploring the small-sample problem in EEG emotion recognition with GCN-based contrastive learning." IEEE Trans. Autom. Sci. Eng., 2027, in press.
 * Xu, G., et al. "Probability distribution alignment and low-rank weight decomposition for source-free domain adaptive brain decoding." In AAAI, Singapore, 2026, pp. 27233-27241.
 * Wu, H., et al. "Calibration-free plug-and-play EEG-based BCIs." IEEE Trans. Pattern Anal. Mach. Intell., 2026, 48(12): 16701-16717.
 * Zhang, J., et al. "EEG feature selection in emotion recognition using a fuzzy information-theoretic based optimization approach." IEEE Trans. Fuzzy Syst., 2025, 33 (8): 2675-2688.
