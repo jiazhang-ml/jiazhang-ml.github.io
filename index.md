@@ -52,7 +52,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Wu, H., et al. "Cold-start next-item recommendation by user-item matching and auto-encoders." IEEE Trans. Serv. Comput., 2023, 16 (4): 2477-2489. [[code](https://github.com/wuhanrui/UIMA)]
 * Guo, Z., et al. "Transferable multi-modal fusion in knee angles and gait phases for their continuous prediction." J. Neural Eng., 2023, 20 (3): 036019.
 
-**<u>Publication to Local Journals:</u>** Click [**this link**](nativepublication.md).
+<u>Publication to Local Journals:</u> Click [**this link**](nativepublication.md).
 
 ---
 
@@ -73,7 +73,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Brain-Inspired Intelligence & BCI: [IEEE Trans. Affective Comput.](https://mc.manuscriptcentral.com/taffc-cs); [IEEE Trans. Biomed. Eng.](https://mc.manuscriptcentral.com/tbme-embs); [IEEE Trans. Cognit. Dev. Syst.](https://mc.manuscriptcentral.com/tcds-ieee); IEEE Trans. Hum.-Mach. Syst.; [IEEE Trans. Neural Syst. Rehabil. Eng.](https://mc.manuscriptcentral.com/tnsre-embs); [J. Neural Eng.](https://mc04.manuscriptcentral.com/jne-iop)...
 * Interdisciplinary Applications of AI: [Artif. Intell. Med.](https://www.editorialmanager.com/aiim/Default.aspx); [IEEE J. Biomed. Health Inform.](https://mc.manuscriptcentral.com/jbhi-embs); IEEE Trans. Audio Speech Lang. Process.; IEEE Trans. Autom. Sci. Eng.; [IEEE Trans. Circuits Syst. Video Technol.](https://mc.manuscriptcentral.com/tcsvt); [IEEE Trans. Image Process.](https://mc.manuscriptcentral.com/tip-ieee); [IEEE Trans. Multimedia](https://mc.manuscriptcentral.com/tmm-ieee); IEEE Trans. Syst. Man Cybern., Syst....
 
-**<u>PC Member:</u>** [NeurIPS](https://openreview.net/login?redirect=/group?id%3DNeurIPS.cc%252F2026%252FConference%252FReviewers); [AAAI](https://openreview.net/login?redirect=/group?id%3DAAAI.org%252F2027%252FConference%252FProgram_Committee); IJCNN...
+<u>PC Member:</u> [NeurIPS](https://openreview.net/login?redirect=/group?id%3DNeurIPS.cc%252F2026%252FConference%252FReviewers); [AAAI](https://openreview.net/login?redirect=/group?id%3DAAAI.org%252F2027%252FConference%252FProgram_Committee); IJCNN...
 
 ---
 
