@@ -28,7 +28,6 @@ Research Interests: My research interests include *machine learning* and *data m
 * Du, G., et al. "Graph-based class-imbalance learning with label enhancement." IEEE Trans. Neural Netw. Learn. Syst., 2023, 34 (9): 6081-6095. 
 * Zhang, J., et al. "Learning from weakly labeled data based on manifold regularized sparse model." IEEE Trans. Cybern., 2022, 52 (5): 3841-3854. [[code](MSWL-master.zip)]
 * Tan, A., et al. "Semi-supervised partial multi-label classification via consistency learning." Pattern Recognit., 2022, 131: 108839.
-* Huang, Z.-A., et al. "Identification of autistic risk candidate genes and toxic chemicals via multi-label learning." IEEE Trans. Neural Netw. Learn. Syst., 2021, 32 (9): 3971-3984.
 * Zhang, J., et al. "Multi-label feature selection via global relevance and redundancy optimization." In IJCAI, Yokohama, Japan, 2020, pp. 2512–2518. [[code](GRRO-master.zip)] [[report](v15.pptx)] [[poster](poster.pdf)]
 * Zhang, J., et al. "Manifold regularized discriminative feature selection for multi-label learning." Pattern Recognit., 2019, 95: 136-150. [[code](MDFS-master.zip)]
 
@@ -51,6 +50,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Wu, H., et al. "High-order proximity and relation analysis for cross-network heterogeneous node classification." Mach. Learn., 2024, 113: 6247-6272. [[code](https://github.com/wuhanrui/HoPRA)]
 * Wu, H., et al. "Cold-start next-item recommendation by user-item matching and auto-encoders." IEEE Trans. Serv. Comput., 2023, 16 (4): 2477-2489. [[code](https://github.com/wuhanrui/UIMA)]
 * Guo, Z., et al. "Transferable multi-modal fusion in knee angles and gait phases for their continuous prediction." J. Neural Eng., 2023, 20 (3): 036019.
+* Huang, Z.-A., et al. "Identification of autistic risk candidate genes and toxic chemicals via multi-label learning." IEEE Trans. Neural Netw. Learn. Syst., 2021, 32 (9): 3971-3984.
 
 <u>Publication to Local Journals:</u> Click [**this link**](nativepublication.md).
 
