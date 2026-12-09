@@ -52,7 +52,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Guo, Z., et al. "Transferable multi-modal fusion in knee angles and gait phases for their continuous prediction." J. Neural Eng., 2023, 20 (3): 036019.
 * Huang, Z.-A., et al. "Identification of autistic risk candidate genes and toxic chemicals via multi-label learning." IEEE Trans. Neural Netw. Learn. Syst., 2021, 32 (9): 3971-3984.
 
-<font color="gray"><u>Selected Publication to Local Journals:</u></font>
+<font color="gray"><u>Native Publication:</u></font>
 * 杜国栋, 王敖, 路鹏伟, 叶倩芝, 张佳*. 复杂数据背景下的多标记学习研究进展. 计算机工程与应用, 2026, 62 (11): 41-61. [[paper](CEA.pdf)]
 
 ---
