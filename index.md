@@ -52,7 +52,8 @@ Research Interests: My research interests include *machine learning* and *data m
 * Guo, Z., et al. "Transferable multi-modal fusion in knee angles and gait phases for their continuous prediction." J. Neural Eng., 2023, 20 (3): 036019.
 * Huang, Z.-A., et al. "Identification of autistic risk candidate genes and toxic chemicals via multi-label learning." IEEE Trans. Neural Netw. Learn. Syst., 2021, 32 (9): 3971-3984.
 
-<u>Publication to Local Journals:</u> Click [**this link**](nativepublication.md).
+<font color="gray"><u>ublication to Local Journals:</u></font>
+* 杜国栋, 王敖, 路鹏伟, 叶倩芝, 张佳*. 复杂数据背景下的多标记学习研究进展. 计算机工程与应用, 2026, 62 (11): 41-61.
 
 ---
 
@@ -73,8 +74,9 @@ Research Interests: My research interests include *machine learning* and *data m
 * Data Mining: [ACM Trans. Knowl. Discov. Data](https://mc.manuscriptcentral.com/tkdd); [IEEE Trans. Big Data](https://mc.manuscriptcentral.com/tbd-cs); [IEEE Trans. Knowl. Data Eng.](https://mc.manuscriptcentral.com/tkde-cs); [Inform. Process. Manag.](https://www.editorialmanager.com/ipm/default.aspx); [Inf. Sci.](https://www.sciencedirect.com/journal/information-sciences); [Knowl. Inf. Syst.](https://www.springer.com/journal/10115)...
 * Brain-Inspired Intelligence & BCI: [IEEE Trans. Affective Comput.](https://mc.manuscriptcentral.com/taffc-cs); [IEEE Trans. Biomed. Eng.](https://mc.manuscriptcentral.com/tbme-embs); [IEEE Trans. Cognit. Dev. Syst.](https://mc.manuscriptcentral.com/tcds-ieee); IEEE Trans. Hum.-Mach. Syst.; [IEEE Trans. Neural Syst. Rehabil. Eng.](https://mc.manuscriptcentral.com/tnsre-embs); [J. Neural Eng.](https://mc04.manuscriptcentral.com/jne-iop)...
 * Interdisciplinary Application of AI: [Artif. Intell. Med.](https://www.editorialmanager.com/aiim/Default.aspx); [IEEE J. Biomed. Health Inform.](https://mc.manuscriptcentral.com/jbhi-embs); IEEE Trans. Audio Speech Lang. Process.; IEEE Trans. Autom. Sci. Eng.; [IEEE Trans. Circuits Syst. Video Technol.](https://mc.manuscriptcentral.com/tcsvt); [IEEE Trans. Image Process.](https://mc.manuscriptcentral.com/tip-ieee); [IEEE Trans. Multimedia](https://mc.manuscriptcentral.com/tmm-ieee); IEEE Trans. Syst. Man Cybern., Syst....
+* Local Journals: [计算机科学前沿（英文版）](https://link.springer.com/journal/11704); [自动化学报（英文版）](https://mc03.manuscriptcentral.com/ieee-jas); [中国科学：信息科学（英文版）](https://mc03.manuscriptcentral.com/scis); [计算机工程](https://www.ecice06.com/CN/1000-3428/home.shtml)...
 
- <u>PC Member:</u> [NeurIPS](https://openreview.net/login?redirect=/group?id%3DNeurIPS.cc%252F2026%252FConference%252FReviewers); [AAAI](https://openreview.net/login?redirect=/group?id%3DAAAI.org%252F2027%252FConference%252FProgram_Committee); IJCNN...
+ <u>PC Member:</u> [NeurIPS](https://openreview.net/login?redirect=/group?id%3DNeurIPS.cc%252F2026%252FConference%252FReviewers); [AAAI](https://openreview.net/login?redirect=/group?id%3DAAAI.org%252F2027%252FConference%252FProgram_Committee); IJCNN; [ChineseCSCW](https://cmt3.research.microsoft.com/User/Login)...
 
 ---
 
