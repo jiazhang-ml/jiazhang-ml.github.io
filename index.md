@@ -88,9 +88,9 @@ Research Interests: My research interests include *machine learning* and *data m
 ---
 #### Teaching at Jinan University
 * Principles of Artificial Intelligence (for undergraduate students), Fall, 2021, 2022, 2023, 2024, 2025, 2026
+* Introduction to Artificial Intelligence (University-wide General Education Course), Fall, 2025, 2026
+* Machine Learning and Deep Learning (for undergraduate students, Artificial Intelligence Application Microprogram), Fall, 2025, 2026
 * Systems Analysis and Design (for undergraduate students), Fall, 2022, 2023, 2024, 2025, 2026
 * Case Study of Software Systems Exp. (for undergraduate students), Fall, 2022, 2023, 2024, 2025, 2026
-* Machine Learning and Deep Learning (for undergraduate students, Artificial Intelligence Application Microprogram), Fall, 2025, 2026
-* Introduction to Artificial Intelligence (University-wide General Education Course), Fall, 2025, 2026
 * New Perspectives on Computer Concepts: Comprehensive (for undergraduate students, in English), Fall, 2021
 
