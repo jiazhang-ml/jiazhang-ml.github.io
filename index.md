@@ -78,12 +78,17 @@ Research Interests: My research interests include *machine learning* and *data m
 
  <u>PC Member:</u> [NeurIPS](https://openreview.net/login?redirect=/group?id%3DNeurIPS.cc%252F2026%252FConference%252FReviewers); [AAAI](https://openreview.net/login?redirect=/group?id%3DAAAI.org%252F2027%252FConference%252FProgram_Committee); IJCNN; [ChineseCSCW](https://cmt3.research.microsoft.com/User/Login)...
 
+<u>Talk:</u> 
+
+* "Multi-Label Learning and Its Application in Visual Semantic Decoding", The 4th Smart Healthcare and Rehabilitation Conference and the 7th Brain-Computer Interface Forum, Shanghai, China, 2029.09.19
+* "Multi-Label Feature Selection via Global Relevance and Redundancy Optimization", The 29th International Joint Conference on Artificial Intelligence, Online, 2021.01.11
+
 ---
 
 #### Honers and Awards
 * World's Top 2% Scientists in Artificial Intelligence Subfield per Composite Citation Indicators, by Stanford University and Elsevier, 2026
-* The First Prize in Science and Technology, by China Association of Chinese Medicine, 2020
-* Best Paper Award, by International Conference on Human-Centered Computing and Data Intelligence, 2026
+* The First Prize in Science and Technology, by China Association of Chinese Medicine, 2020 (Title: 基于状态辨识的中医智能化四诊技术集成与应用研究)
+* Best Paper Award, by International Conference on Human-Centered Computing and Data Intelligence, 2026 (Title: Multi-view multi-label visual semantic decoding from fMRI via collaborative learning of shared and view-specific representations)
 * The Recipient of the Outstanding Youth Project, by Jinan University, 2024
 
 ---
