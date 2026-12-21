@@ -47,6 +47,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * Yuan, C., et al. "Bridging entity discontinuity: Zero-shot relation triplet extraction with boundary-guided graph path refinement."  In AAAI, Montréal, Canada, 2027.
 * Wu, H., et al. "Cold-start user recommendation via heterogeneous domain adaptation." ACM Trans. Inform. Syst., 2025, 43 (5): 1-26. [[code](https://github.com/wuhanrui/FDMA)]
 * Guo, Z., et al. "Online transfer learning with pseudo label for gait phase prediction." IEEE Trans. Instrum. Meas., 2024, 73: 1-15.
+* Wu, H., et al. "Feature matching machine for cold-start recommendation." IEEE Trans. Serv. Comput., 2024, 17 (1): 98-112.
 * Wu, H., et al. "High-order proximity and relation analysis for cross-network heterogeneous node classification." Mach. Learn., 2024, 113: 6247-6272. [[code](https://github.com/wuhanrui/HoPRA)]
 * Wu, H., et al. "Cold-start next-item recommendation by user-item matching and auto-encoders." IEEE Trans. Serv. Comput., 2023, 16 (4): 2477-2489. [[code](https://github.com/wuhanrui/UIMA)]
 * Guo, Z., et al. "Transferable multi-modal fusion in knee angles and gait phases for their continuous prediction." J. Neural Eng., 2023, 20 (3): 036019.
