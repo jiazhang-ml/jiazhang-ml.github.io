@@ -78,7 +78,7 @@ Research Interests: My research interests include *machine learning* and *data m
 
  <u>PC Member:</u> [NeurIPS](https://openreview.net/login?redirect=/group?id%3DNeurIPS.cc%252F2026%252FConference%252FReviewers); [AAAI](https://openreview.net/login?redirect=/group?id%3DAAAI.org%252F2027%252FConference%252FProgram_Committee); IJCNN; [ChineseCSCW](https://cmt3.research.microsoft.com/User/Login)...
 
-<u>Talk:</u> 
+<u>Academic Report:</u> 
 
 * "Multi-Label Learning and Its Application in Visual Semantic Decoding", The 4th Smart Healthcare and Rehabilitation Conference and the 7th Brain-Computer Interface Forum, Shanghai, China, 2029.09.19
 * "Multi-Label Feature Selection via Global Relevance and Redundancy Optimization", The 29th International Joint Conference on Artificial Intelligence, Online, 2021.01.11
