@@ -87,8 +87,8 @@ Research Interests: My research interests include *machine learning* and *data m
 
 #### Honers and Awards
 * World's Top 2% Scientists in Artificial Intelligence Subfield per Composite Citation Indicators, by Stanford University and Elsevier, 2026
-* The First Prize in Science and Technology, by China Association of Chinese Medicine, 2020 (Title: 基于状态辨识的中医智能化四诊技术集成与应用研究)
-* Best Paper Award, by International Conference on Human-Centered Computing and Data Intelligence, 2026 (Title: Multi-view multi-label visual semantic decoding from fMRI via collaborative learning of shared and view-specific representations)
+* The First Prize in Science and Technology, by China Association of Chinese Medicine, 2020
+* Best Paper Award, by International Conference on Human-Centered Computing and Data Intelligence, 2026
 * The Recipient of the Outstanding Youth Project, by Jinan University, 2024
 
 ---
