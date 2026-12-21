@@ -90,6 +90,7 @@ Research Interests: My research interests include *machine learning* and *data m
 * The First Prize in Science and Technology, by China Association of Chinese Medicine, 2020
 * Best Paper Award, by International Conference on Human-Centered Computing and Data Intelligence, 2026
 * The Recipient of the Outstanding Youth Project, by Jinan University, 2024
+* Excellent Ph.D. Thesis Award, By Xiamen University, 2020
 
 ---
 #### Teaching at Jinan University
