@@ -9,7 +9,7 @@ layout: default
 
 Research Interests: My research interests include *machine learning* and *data mining*. In particular, I am interested in multi-label learning, weak label learning, feature selection, and information fusion. I am also interested in various machine learning applications, such as brain-computer interface and TCM health management.
 
-“‌*长风破浪会有时，直挂云帆济沧海。*”    —— 李白，*《行路难·其一》*
+“‌*长风破浪会有时, 直挂云帆济沧海.*”    —— 李白, *《行路难·其一》*
 
 ---
 
