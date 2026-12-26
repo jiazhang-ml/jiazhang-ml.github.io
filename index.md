@@ -62,9 +62,9 @@ Research Interests: My research interests include *machine learning* and *data m
 * Local Journals: [CAAI Trans. Intell. Technol.](https://mc.manuscriptcentral.com/caai-theiet-cit); Front. Comput. Sci.; [Sci. China Inf. Sci.](https://mc03.manuscriptcentral.com/scis); [计算机工程](https://www.ecice06.com/CN/1000-3428/home.shtml)...
 
 <u>PC Member:</u> 
-* [NeurIPS](https://openreview.net/login?redirect=/group?id=NeurIPS.cc%2F2026%2FConference%2FReviewers) (Conference on Neural Information Processing Systems), MIT Press, 2026
-* [AAAI](https://openreview.net/login?redirect=/group?id=AAAI.org%2F2027%2FConference%2FProgram_Committee) (AAAI Conference on Artificial Intelligence), AAAI, 2024, 2026, 2027
-* [ChineseCSCW](https://cmt3.research.microsoft.com/User/Login) (CCF Conference on Computer Supported Cooperative Work and Social Computing), Springer, 2024, 2025, 2026
+* [NeurIPS](https://openreview.net/login?redirect=/group?id=NeurIPS.cc%2F2026%2FConference%2FReviewers), 2026
+* [AAAI](https://openreview.net/login?redirect=/group?id=AAAI.org%2F2027%2FConference%2FProgram_Committee), 2024, 2026, 2027
+* [ChineseCSCW](https://cmt3.research.microsoft.com/User/Login), 2024, 2025, 2026
 
 <u>Academic Report:</u>
 * "Multi-Label Learning Framework with Application to Semantic Decoding", The 4th Smart Healthcare and Rehabilitation Conference and the 7th BCI Forum, Shanghai, China, 2025.09.19
