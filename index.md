@@ -9,6 +9,8 @@ layout: default
 
 Research Interests: My research interests include *machine learning* and *data mining*. In particular, I am interested in multi-label learning, weak label learning, feature selection, and information fusion. I am also interested in various machine learning applications, such as brain-computer interface and TCM health management.
 
+Aphorism: “*There is only one heroism in the world: to see the world as it is, and to love it.*”    ———— Romain Rolland, *Vie de Michel-Ange*
+
 **Email:** [jiazhang@jnu.edu.cn](mailto:jiazhang@jnu.edu.cn)
 
 ---
