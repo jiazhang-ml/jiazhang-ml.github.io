@@ -5,13 +5,11 @@ layout: default
 
 <img class="profile-picture" src="jiazhang.jpg">
 
-**Brief Bio:** I am currently working in the [College of Information Science and Technology](https://xxxy.jnu.edu.cn/main.htm) of [Jinan University](https://www.jnu.edu.cn/). I received my Ph.D. degree in the [School of Informatics](https://informatics.xmu.edu.cn/) of [Xiamen University](https://www.xmu.edu.cn/), in 2020, supervised by Prof. Shaozi Li. I was a visiting student at the Department of Computer Science of City University of Hong Kong, in 2019, supervised by Prof. Kay Chen Tan. I am an [IEEE](https://ieeexplore.ieee.org/Xplore/home.jsp) member (MIEEE'2023), and the member of the [IEEE Computational Intelligence Society](https://cis.ieee.org/) (2025 - data). Dr. Zhang is serving as an Associate Editor for [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
+**Brief Bio:** I am currently working in the [College of Information Science and Technology](https://xxxy.jnu.edu.cn/main.htm) of [Jinan University](https://www.jnu.edu.cn/). I received my Ph.D. degree in the [School of Informatics](https://informatics.xmu.edu.cn/) of [Xiamen University](https://www.xmu.edu.cn/), in 2020, supervised by Prof. Shaozi Li. I was a visiting student at the Department of Computer Science of City University of Hong Kong, in 2019, supervised by Prof. Kay Chen Tan. I am an [IEEE](https://ieeexplore.ieee.org/Xplore/home.jsp) member (MIEEE'2023), and the member of the [IEEE Computational Intelligence Society](https://cis.ieee.org/) (2025 - data). Dr. Zhang is serving as an Associate Editor for [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207). **Email:** [jiazhang@jnu.edu.cn](mailto:jiazhang@jnu.edu.cn)
 
 Research Interests: My research interests include *machine learning* and *data mining*. In particular, I am interested in multi-label learning, weak label learning, feature selection, and information fusion. I am also interested in various machine learning applications, such as brain-computer interface and TCM health management.
 
 “‌*长风破浪会有时，直挂云帆济沧海。*”    ———— 李白, *《行路难·其一》*
-
-**Email:** [jiazhang@jnu.edu.cn](mailto:jiazhang@jnu.edu.cn)
 
 ---
 
