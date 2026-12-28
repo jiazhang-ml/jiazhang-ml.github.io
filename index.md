@@ -19,10 +19,10 @@ Research Interests: My research interests include *machine learning* and *data m
 * Liu, S., et al. "A geometry-preserving domain adaptation algorithm for EEG motor imagery classification." IEEE Trans. Syst. Man Cybern., Syst., 2027, in press. [[code](https://github.com/JNU-IHCILab/GUDA)]
 * Ye, Q., et al. "Multimodal multilabel semantic decoding from fMRI by hierarchical feature encoding." IEEE J. Biomed. Health Inform., 2027, in press. [[Supplement](https://github.com/JNU-IHCILab/JBHI-MMSD-Supplementary/tree/main)]
 * Du, G., et al. "Missing multi-label learning with TSK fuzzy system and adaptive graph." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3196-3210. [[code](https://github.com/wangao-ysu/M2FSAG)] [[Supplement](https://gddu.site/generic/web/viewer.html?file=M^{2}FSAG_SUPPLEMENTAL_MATERIAL.pdf)]
-* Huang, W., et al. “Multi-view multi-label visual semantic decoding from fMRI via collaborative learning of shared and view-specific representations.” In HCC, 2026. [Best Paper Award]
 * Ye, Q., et al. "Dual fuzzy modeling for semi-supervised multi-label feature selection." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3404-3418. [[code](https://github.com/JNU-IHCILab/DuetFS)] [[Supplement](https://ieeexplore.ieee.org/ielx8/91/11723310/11652928/supp1-3722843.pdf?arnumber=11652928)]
 * Xu, G., et al. "Probability distribution alignment and low-rank weight decomposition for source-free domain adaptive brain decoding." In AAAI, Singapore, 2026, pp. 27233-27241.
 * Wu, H., et al. "Calibration-free plug-and-play EEG-based BCIs." IEEE Trans. Pattern Anal. Mach. Intell., 2026, 48(12): 16701-16717.
+* Huang, W., et al. “Multi-view multi-label visual semantic decoding from fMRI via collaborative learning of shared and view-specific representations.” In HCC, 2026. [Best Paper Award]
 * Zhang, J., et al. "EEG feature selection in emotion recognition using a fuzzy information-theoretic based optimization approach." IEEE Trans. Fuzzy Syst., 2025, 33 (8): 2675-2688.
 * Ye, Q., et al. "SMLE: Semi-supervised multi-label learning with label enhancement." IEEE Trans. Knowl. Data Eng., 2025, 37 (9): 5613-5626. [[code](https://github.com/JNU-IHCILab/SMLE)]
 * Li, Y., et al. "Consistent and specific multi-view multi-label learning with correlation information." Inf. Sci., 2025, 687: 121395.
