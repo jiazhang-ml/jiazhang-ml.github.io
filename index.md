@@ -65,7 +65,7 @@ Research Interests: My research interests include *machine learning* and *data m
 
 <u>Academic Report:</u>
 * "Multi-Label Learning Framework with Application to Semantic Decoding", The 4th Smart Healthcare and Rehabilitation Conference and the 7th BCI Forum, Shanghai, China, 2025.09.19
-* "Multi-Label Feature Selection via Global Relevance and Redundancy Optimization", The 29th International Joint Conference on Artificial Intelligence, Online, 2021.01.11
+* "Multi-Label Feature Selection via Global Relevance and Redundancy Optimization", The 29th International Joint Conference on Artificial Intelligence, Online (due to COVID-19), 2021.01.11
 
 ---
 
