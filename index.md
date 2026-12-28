@@ -5,7 +5,7 @@ layout: default
 
 <img class="profile-picture" src="jiazhang.jpg">
 
-**Brief Bio:** I am currently working in the [College of Information Science and Technology](https://xxxy.jnu.edu.cn/main.htm) of [Jinan University](https://www.jnu.edu.cn/). I received my Ph.D. degree in the [School of Informatics](https://informatics.xmu.edu.cn/) of [Xiamen University](https://www.xmu.edu.cn/), in 2020, supervised by Prof. Shaozi Li. I was a visiting student at the Department of Computer Science of City University of Hong Kong, in 2019, supervised by Prof. Kay Chen Tan. I am an [IEEE](https://ieeexplore.ieee.org/Xplore/home.jsp) member (MIEEE'2023), and the member of the [IEEE Computational Intelligence Society](https://cis.ieee.org/) (2025 - data). Dr. Zhang is serving as an Associate Editor for [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
+**Brief Bio:** I am currently working in the [College of Information Science and Technology](https://xxxy.jnu.edu.cn/main.htm) of [Jinan University](https://www.jnu.edu.cn/). I got my Ph.D. degree in the [School of Informatics](https://informatics.xmu.edu.cn/) of [Xiamen University](https://www.xmu.edu.cn/), in 2020, supervised by Prof. Shaozi Li. I was a visiting student at the Department of Computer Science of City University of Hong Kong, in 2019, supervised by Prof. Kay Chen Tan. I am an [IEEE](https://ieeexplore.ieee.org/Xplore/home.jsp) member (MIEEE'2023), and the member of the [IEEE Computational Intelligence Society](https://cis.ieee.org/) (2025 - data). Dr. Zhang is serving as an Associate Editor for [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
 
 Research Interests: My research interests include *machine learning* and *data mining*. In particular, I am interested in multi-label learning, weak label learning, feature selection, and information fusion. I am also interested in various machine learning applications, such as brain-computer interface and TCM health management.
 
@@ -65,7 +65,7 @@ Research Interests: My research interests include *machine learning* and *data m
 <u>PC Member:</u> [NeurIPS](https://openreview.net/login?redirect=/group?id=NeurIPS.cc%2F2026%2FConference%2FReviewers) (2026); [AAAI](https://openreview.net/login?redirect=/group?id=AAAI.org%2F2027%2FConference%2FProgram_Committee) (2024, 2026, 2027); [ChineseCSCW](https://cmt3.research.microsoft.com/User/Login) (2024-2026)
 
 <u>Academic Report:</u>
-* "Multi-Label Learning Framework with Application to Semantic Decoding", The 4th Smart Healthcare and Rehabilitation Conference and the 7th brain-computer interface Forum, Shanghai, China, 2025.09.19
+* "Multi-Label Learning Framework with Application to Semantic Decoding", The 4th Smart Healthcare and Rehabilitation Conference and the 7th BCI Forum, Shanghai, China, 2025.09.19
 * "Multi-Label Feature Selection via Global Relevance and Redundancy Optimization", The 29th International Joint Conference on Artificial Intelligence, Online (due to COVID-19), 2021.01.11
 
 ---
