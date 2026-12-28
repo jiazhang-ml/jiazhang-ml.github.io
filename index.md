@@ -15,7 +15,7 @@ Research Interests: My research interests include *machine learning* and *data m
 
 #### Publications and Citations: [at DBLP (2016 - date)](https://dblp.org/pid/80/2266-19.html) and [by Google Scholar](https://scholar.google.com.hk/citations?user=yBaTk-gAAAAJ&hl=en)
 
-* Li, Y., et al. "Multi-label semantic decoding via hierarchical encoding and sparse representation fusion." Pattern Recognit., 2027, 182: 114789. [[code](https://github.com/cseroun06/HERF)] [[data1](https://naturalscenesdataset.org/)] [[data2](https://crcns.org/data-sets/vc/vim-2)] [[data3](https://bold5000-dataset.github.io/website/download.html)]
+* Li, Y., et al. "Multi-label semantic decoding via hierarchical encoding and sparse representation fusion." Pattern Recognit., 2027, 182: 114789. [[code](https://github.com/cseroun06/HERF)] [[NSD data](https://naturalscenesdataset.org/)] [[vim-2 data](https://crcns.org/data-sets/vc/vim-2)] [[BOLD5000 data](https://bold5000-dataset.github.io/website/download.html)]
 * Liu, S., et al. "A geometry-preserving domain adaptation algorithm for EEG motor imagery classification." IEEE Trans. Syst. Man Cybern., Syst., 2027, in press. [[code](https://github.com/JNU-IHCILab/GUDA)]
 * Ye, Q., et al. "Multimodal multilabel semantic decoding from fMRI by hierarchical feature encoding." IEEE J. Biomed. Health Inform., 2027, in press. [[Supplement](https://github.com/JNU-IHCILab/JBHI-MMSD-Supplementary/tree/main)]
 * Du, G., et al. "Missing multi-label learning with TSK fuzzy system and adaptive graph." IEEE Trans. Fuzzy Syst., 2026, 34 (10): 3196-3210. [[code](https://github.com/wangao-ysu/M2FSAG)] [[Supplement](https://gddu.site/generic/web/viewer.html?file=M^{2}FSAG_SUPPLEMENTAL_MATERIAL.pdf)]
