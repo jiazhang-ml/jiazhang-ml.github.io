@@ -7,7 +7,7 @@ layout: default
 
 **Brief Bio:** Jia Zhang is currently working in the [College of Information Science and Technology](https://xxxy.jnu.edu.cn/main.htm) of [Jinan University](https://www.jnu.edu.cn/). He got his Ph.D. degree in the [School of Informatics](https://informatics.xmu.edu.cn/) of [Xiamen University](https://www.xmu.edu.cn/), in 2020, supervised by Prof. Shaozi Li. He was a visiting student at the Department of Computer Science of City University of Hong Kong, in 2019, supervised by Prof. Kay Chen Tan. He is an [IEEE](https://ieeexplore.ieee.org/Xplore/home.jsp) member (MIEEE'2023), and the member of the [IEEE Computational Intelligence Society](https://cis.ieee.org/) (2025 - data). Dr. Zhang is serving as an Associate Editor for [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10207).
 
-Research Interests: His research interests include *machine learning* and *data mining*. In particular, he is interested in multi-label learning, weak label learning, feature selection, and information fusion. He is also interested in various machine learning applications, such as brain-computer interface and TCM health management.
+Research Interests: His research interests include *machine learning* and *data mining*. Specially, he is interested in multi-label learning, weak label learning, feature selection, and information fusion. He is also interested in various machine learning applications, such as brain-computer interface and TCM health management.
 
 “‌*长风破浪会有时, 直挂云帆济沧海.*”    —— 李白, *《行路难·其一》*
 
